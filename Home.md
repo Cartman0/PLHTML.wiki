@@ -12,7 +12,7 @@ Any suggestions or comments are welcome!✍🙆
 
 ```mermaid
 flowchart TD
-  A-- text -->B
+  A-- text -->B;
 ```
 
 
