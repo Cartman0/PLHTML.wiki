@@ -1,6 +1,6 @@
 Welcome to the PLHTML wiki!
 
-# Practical Logic
+# Practical Logic HTML
 
 ## Introduction
 
@@ -9,15 +9,17 @@ This is a project thinking to deal HTML logically with natural language(English,
 Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/discussions)!✍🙆
 
 
-## Logical argument 論証
+## Basics of Practical logic
 
-```mermaid
-  graph TD
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+### Logical argument 論証
+
+
+code:
+
+```
+graph TD;
+    P["premise（前提・根拠）"]-- "derivation（導出）" -->C["conclusion（帰結・結論）"];
 ```
 
 
-## Derivation 導出
+### Derivation 導出
