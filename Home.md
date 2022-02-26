@@ -8,11 +8,15 @@ This is a project thinking to deal HTML logically with natural language(English,
 
 Any suggestions or comments are welcome!✍🙆
 
+
 ## Logical argument 論証
 
 ```mermaid
-flowchart TD
-  A-- text -->B;
+  graph TD
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
 ```
 
 
