@@ -10,4 +10,10 @@ Any suggestions or comments are welcome!✍🙆
 
 ## Logical argument 論証
 
+```mermaid
+flowchart TD
+  A-- text -->B
+```
+
+
 ## Derivation 導出
