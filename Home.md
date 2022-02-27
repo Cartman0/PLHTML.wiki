@@ -34,4 +34,18 @@ There are mainly 3 types in argument structures:
 
 ※There is also a "divergent argument", but it is omitted. Because we can think that there are multiple single argument. 
 
+#### single argument （単純論証）
+
+example of sentences:
+
+- *Because* A, B.
+- B. *Because* A.
+- A, *so* B.
+- *If* x *is* A, x *is* B.
+
+#### linked argument （結合論証）
+
+#### convergent argument （合流論証）
+
+
 ### Derivation 導出
