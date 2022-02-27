@@ -32,7 +32,7 @@ There are mainly 3 types in argument structures:
 
 <cite>[Iyad Rahwan, "Mass argumentation and the Semantic Web", 2008, Fig3.Common basic argument structures.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3199381)</cite>
 
-※There is also a "divergent argument", but it is omitted. Because we can think that there are multiple single argument. 
+⚠️ There is also a "divergent argument", but it is omitted. Because we can think that there are multiple single argument. 
 
 #### Single argument （単純論証）
 
