@@ -55,9 +55,14 @@ There are mainly 2 types in derivation:
 - presumption （推測）
 - deduction （演繹）
 
-### Logical argument including assumption 仮定を含む論証
+### Indirect argument （間接論証）
+
+- direct argument（直接論証）: arguments that premises derives **directly** a conclusion.
+- indirect argument （間接論証）:
+
+#### Logical argument including assumption 仮定を含む論証
 
 Logical arguments including assumption are very similar to proof by contradiction.
 But we are not limited it to a mathematical proof by contradiction here.
 
-#### Example
+##### Examples
