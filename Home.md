@@ -49,3 +49,9 @@ example of sentences:
 
 
 ### Derivation 導出
+
+There are mainly 2 types in derivation:
+
+- presumption （推測）
+- deduction （演繹）
+
