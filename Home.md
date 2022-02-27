@@ -58,7 +58,7 @@ There are mainly 2 types in derivation:
 ### Indirect argument （間接論証）
 
 - direct argument（直接論証）: arguments that premises derives **directly** a conclusion.
-- indirect argument （間接論証）:
+- indirect argument （間接論証）: arguments that making some assumption, thinking the conclusion derived from it, then concluding the acceptance or rejection of it.
 
 #### Logical argument including assumption 仮定を含む論証
 
