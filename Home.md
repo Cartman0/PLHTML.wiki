@@ -13,8 +13,9 @@ Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/dis
 
 ### Logical argument 論証
 
+fig: https://github.com/Cartman0/PLHTML/blob/main/wiki/img/mermaid/fig_naive_argument.md
 
-code:
+mermaid code:
 
 ```
 graph TD;
