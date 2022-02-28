@@ -66,3 +66,8 @@ Logical arguments including assumption are very similar to proof by contradictio
 But we are not limited it to a mathematical proof by contradiction here.
 
 ##### Examples
+
+> - B「Both of my mom and dad will be killed.」
+> - G「No problem. Using the dragon ball, they can be revived.」
+>
+> <cite>Akira Toriyama, "Dragon Ball Z, Vol. 24: Hercule to the Rescue (English Edition)", VIZ Media: SHONEN JUMP, ASIN: ‎B00FDZETKO</cite>
