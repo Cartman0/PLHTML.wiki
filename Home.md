@@ -115,3 +115,7 @@ graph TD
 </details>
 
 Even though Goku assumes (1), he concludes (2) from premise (3)-2.
+
+## Reference
+
+- [Shigeki Noya, "新版 論理トレーニング", (哲学教科書シリーズ), ISBN-13:978-4782802113, 2006](https://amzn.to/35B1Oec)
