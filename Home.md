@@ -67,7 +67,13 @@ But we are not limited it to a mathematical proof by contradiction here.
 
 ##### Examples
 
-> - B「My mom and dad will be killed.」
-> - G「No problem. Using the dragon ball, they can be revived.」
+###### Example1: G「No problem.」
+ 
+> ![one scene of dragon ball z](https://github.com/Cartman0/PLHTML/blob/main/wiki/img/e.g.dragonball/dragonballz_vol24_ch279.PNG?raw=true)
 >
-> <cite>Akira Toriyama, "Dragon Ball Z, Vol. 24: Hercule to the Rescue (English Edition)", chapter279,VIZ Media: SHONEN JUMP, ASIN: ‎B00FDZETKO</cite>
+> - B「Mom and dad will be killed!」
+> - G「(No problem.) The Dragon Balls'll bring them back to life.」
+>
+> <cite>Akira Toriyama, "Dragon Ball Z, Vol. 24: Hercule to the Rescue (English Edition)", chapter279, VIZ Media: SHONEN JUMP, ASIN: ‎B00FDZETKO</cite>
+>
+> ⚠️ Goku's quote with round brackets has been omitted in English edition, perhaps due to character number per 1 frame. 
