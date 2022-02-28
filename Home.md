@@ -41,7 +41,7 @@ example of sentences:
 - *Because* A, B.
 - B. *Because* A.
 - A, *so* B.
-- *If* x *is* A, x *is* B.
+- *If* A, *then* B.
 
 #### Linked argument （結合論証）
 
