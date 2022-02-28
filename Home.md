@@ -77,3 +77,12 @@ But we are not limited it to a mathematical proof by contradiction here.
 > <cite>Akira Toriyama, "Dragon Ball Z, Vol. 24: Hercule to the Rescue (English Edition)", chapter279, VIZ Media: SHONEN JUMP, ASIN: ‎B00FDZETKO</cite>
 >
 > ⚠️ Goku's quote with round brackets has been omitted in English edition, perhaps due to character number per 1 frame. 
+
+First, we number each sentence.
+
+- (1)Mom and dad will be killed.
+- (2)No problem.
+- (3)The Dragon Balls'll bring them back to life.
+
+Next, try to draw a argument diagram.
+
