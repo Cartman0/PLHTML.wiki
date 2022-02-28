@@ -112,6 +112,6 @@ graph TD
   E-->F;
 ```
 
-Even though Goku assumes (1), he concludes (2) from premise (3)-2.
-
 </details>
+
+Even though Goku assumes (1), he concludes (2) from premise (3)-2.
