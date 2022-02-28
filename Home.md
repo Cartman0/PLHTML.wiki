@@ -84,5 +84,32 @@ First, we number each sentence.
 - (2)No problem.
 - (3)The Dragon Balls'll bring them back to life.
 
-Next, try to draw a argument diagram.
+(3) includs the meaning to 'we use the Dragon ball.'.
+I.e. (if we use the Dragon ball), 'the Dragon Balls'll bring them back to life.'.
+We also number this sentence.
 
+- (3)-1: We use the Dragon ball.
+- (3)-2: The Dragon Balls'll bring them back to life.
+
+Next, try to draw a argument diagram for this argument.
+
+fig: https://github.com/Cartman0/PLHTML/blob/main/wiki/img/e.g.dragonball/argument_diagram.md
+
+<details>
+<summary>mermaid code:</summary>
+
+```
+graph TD
+  A[/"Assuming that (1)'Mom and dad will be killed.'"\];
+  B["(1)"];
+  A-->B;
+  C["(3)-1: 'We use the Dragon ball.'"];
+  D["(3)-2: 'The Dragon Balls'll bring them back to life.'"];
+  B-->C-->D;
+  E[\"End of assumption"/];
+  D-->E;
+  F["(2)'No problem.'"];
+  E-->F;
+```
+
+</details>
