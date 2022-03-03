@@ -13,7 +13,7 @@ Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/dis
 
 - [PGF/TikZ](https://github.com/pgf-tikz/pgf): tex package. input:`.tex`
   - PGF is a TeX macro package for generating graphics. it can also draw Venn diagrams and Euler diagrams.
-- [Graphviz](https://graphviz.org/): C. input:`.dot` output: [svg,etc](https://graphviz.org/docs/outputs/)
+- [Graphviz](https://graphviz.org/)[[repo](https://gitlab.com/graphviz/graphviz)]: C. input:`.dot` output: [svg,etc](https://graphviz.org/docs/outputs/)
   - can select [layout styles](http://www.graphviz.org/docs/layouts/) 
     - [dot.c](https://gitlab.com/graphviz/graphviz/-/blob/main/cmd/dot/dot.c)
 - [Viz.js](https://github.com/mdaines/viz.js): js, end of update in 2018(v2.1.2)?
