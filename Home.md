@@ -9,6 +9,12 @@ This is a project thinking to deal HTML more logically with natural language(Eng
 Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/discussions)!✍🙆
 
 
+## Tools that may help visualize logic
+
+- [PGF/TikZ](https://github.com/pgf-tikz/pgf): tex package. input:`.tex`
+  - PGF is a TeX macro package for generating graphics. it can also draw Venn diagrams and Euler diagrams.
+
+
 ## Basics of Practical logic
 
 ### Logical argument 論証
