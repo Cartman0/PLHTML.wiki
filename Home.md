@@ -17,6 +17,7 @@ Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/dis
   - can select [layout styles](http://www.graphviz.org/docs/layouts/) 
     - [dot.c](https://gitlab.com/graphviz/graphviz/-/blob/main/cmd/dot/dot.c)
   - [hpcc-js-wasm/graphviz.wasm](https://github.com/hpcc-systems/hpcc-js-wasm/): wasm(js)
+    - [example html code](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/helloworld.html)
     - [building env](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/docker/ubuntu-dev.dockerfile) 
   - [Viz.js](https://github.com/mdaines/viz.js): js, end of update in 2018(v2.1.2)?
 
