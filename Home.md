@@ -26,7 +26,8 @@ Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/dis
     - [building env](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/docker/ubuntu-dev.dockerfile) 
     - [cmake for emscripten](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/cpp/graphviz/graphvizlib/CMakeLists.txt) -> `.js` -> tsc `.js` -> `.es6`
   - [Viz.js](https://github.com/mdaines/viz.js): js, end of update in 2018(v2.1.2)?
-- [D3.js](https://d3js.org/)[[repo](https://github.com/d3/d3)]: [v7](https://github.com/d3/d3/releases/tag/v7.0.0) in 2021 June, [CDN](https://d3js.org/d3.v7.min.js), for interactive chart, input:js, output: svg
+- [D3.js](https://d3js.org/)[[repo](https://github.com/d3/d3)]: [v7](https://github.com/d3/d3/releases/tag/v7.0.0) in 2021 June, [CDN](https://d3js.org/d3.v7.min.js), for interactive chart, input:`.js`, output: `.svg`
+- [NetworkX](https://networkx.org/): Python package for network analysis, input: `.py`, output: `.dot` by `write_dot` func
 
 ## Basics of Practical logic
 
@@ -134,6 +135,14 @@ graph TD
 </details>
 
 Even though Goku assumes (1), he concludes (2) from premise (3)-2.
+
+## Argument diagrams is Network Graph?
+
+we can think argument diagram like Network graph ?
+For example:
+
+- if the premise(`A`) in linked arguments (`A->B->C`) is invalid, `B` and `C` are also invalid.    
+Then, if we think it like network graph, node A has cut (or cut edge A-> B), indegree of `B` changes 1 to 0, can node `B`?
 
 ## Reference
 
