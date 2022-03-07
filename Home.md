@@ -8,6 +8,11 @@ This is a project thinking to deal HTML more logically with natural language(Eng
 
 Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/discussions)!✍🙆
 
+## Goals of this project
+
+### small goal1: automatically drawing argument diagrams with "logic tag" like html
+
+### small goal2: automatically drawing argument's skeleton diagrams
 
 ## Tools that may help visualize logics
 
