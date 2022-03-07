@@ -9,7 +9,7 @@ This is a project thinking to deal HTML more logically with natural language(Eng
 Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/discussions)!✍🙆
 
 
-## Tools that may help visualize logic
+## Tools that may help visualize logics
 
 - [PGF/TikZ](https://github.com/pgf-tikz/pgf): tex package. input:`.tex`
   - PGF is a TeX macro package for generating graphics. it can also draw Venn diagrams and Euler diagrams.
@@ -21,6 +21,7 @@ Any suggestions or comments are [welcome](https://github.com/Cartman0/PLHTML/dis
     - [building env](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/docker/ubuntu-dev.dockerfile) 
     - [cmake for emscripten](https://github.com/hpcc-systems/hpcc-js-wasm/blob/trunk/cpp/graphviz/graphvizlib/CMakeLists.txt) -> `.js` -> tsc `.js` -> `.es6`
   - [Viz.js](https://github.com/mdaines/viz.js): js, end of update in 2018(v2.1.2)?
+- [D3.js](https://d3js.org/)[[repo](https://github.com/d3/d3)]: [v7](https://github.com/d3/d3/releases/tag/v7.0.0) in 2021 June, [CDN](https://d3js.org/d3.v7.min.js), for interactive chart, input:js, output: svg
 
 ## Basics of Practical logic
 
