@@ -136,6 +136,13 @@ graph TD
 
 Even though Goku assumes (1), he concludes (2) from premise (3)-2.
 
+### Counterarguments (反論)
+
+Counterarguments are 2 type.
+
+- To criticism 批判する
+- To disagree 異論を唱える
+
 ## Argument diagrams is Network Graph?
 
 we can think argument diagram like Network graph ?
